@@ -1,0 +1,29 @@
+{
+    "seed" : 123456,
+    "out_dir_prefix": "results",
+    "dataset_pretrain": ["AIBL"],
+
+    "transfer": 0,
+    
+    "sampling": "None",
+    "seeds_range_details": {
+        "start": 1,
+        "end": 2,
+        "step": 1
+    },
+    
+    "suffix_train" : "setadsite",
+    "suffix_test" : "settesite",
+    "suffix_AD" : "setteDemsite",
+    
+    "params_training": {
+        "cols_cov": ["age", "sex"],
+        "xmin_pad": 5,
+        "xmax_pad": 5,
+        "basis": "bspline",
+        "algo": "blr",
+        "optimizer": "powell",
+        "warp": "WarpSinArcsinh",
+        "nknots": 3
+    }
+}

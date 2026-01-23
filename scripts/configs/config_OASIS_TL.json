@@ -1,0 +1,28 @@
+{
+    "seed" : 123456,
+    "out_dir_prefix": "results_TL",
+    "out_dir_pretrain": "results",
+    "dataset_pretrain": ["UKB"],
+    "site_ids_tr": ["UKB_1", "UKB_2", "UKB_3"],
+
+    "transfer": 1,
+    "dataset_transfer": "OASIS",
+
+    "sampling": "None",
+
+    "suffix_estimate" : "TLsetadsite",
+    "suffix_test" : "TLsettesite",
+    "suffix_AD" : "TLsetteDemsite",
+    "suffix_TL" : "TL",
+
+    "params_training": {
+        "cols_cov": ["age", "sex"],
+        "xmin_pad": 5,
+        "xmax_pad": 5,
+        "basis": "bspline",
+        "algo": "blr",
+        "optimizer": "powell",
+        "warp": "WarpSinArcsinh",
+        "nknots": 3
+    }
+}
