@@ -3,7 +3,7 @@ import json
 
 #TODO change results dir
 
-def setup_paths_and_config(config_path, result_dir_name = 'results_cleaning', root_dir=None, transfer=False):
+def setup_paths_and_config(config_path, result_dir_name = 'results', root_dir=None, transfer=False):
     if root_dir is None:
         root_dir = os.path.dirname(os.getcwd())
 

@@ -1,0 +1,17 @@
+dataset,split,sex,mean_sd,p25_p75
+OASIS,Train HC,Male,68.99 ± 7.55,65.6–74.1
+OASIS,Train HC,Female,67.66 ± 7.97,63.2–73.7
+OASIS,Test HC,Male,69.05 ± 7.67,66.1–73.6
+OASIS,Test HC,Female,67.69 ± 7.97,63.9–73.3
+OASIS,Test AD,Male,73.69 ± 6.06,69.6–78.6
+OASIS,Test AD,Female,73.91 ± 5.93,70.4–77.9
+AIBL,Train HC,Male,72.43 ± 5.19,67.9–76.0
+AIBL,Train HC,Female,72.02 ± 5.56,67.7–76.2
+AIBL,Test HC,Male,72.38 ± 5.46,69.0–77.0
+AIBL,Test HC,Female,72.47 ± 5.42,68.8–77.3
+AIBL,Test AD,Male,73.51 ± 6.59,69.3–79.0
+AIBL,Test AD,Female,73.65 ± 6.75,71.5–79.8
+UKB,Train HC,Male,65.22 ± 7.80,59.3–71.3
+UKB,Train HC,Female,63.87 ± 7.52,58.0–69.7
+UKB,Test HC,Male,65.20 ± 7.72,59.3–71.2
+UKB,Test HC,Female,63.85 ± 7.51,58.0–69.6

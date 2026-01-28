@@ -1,0 +1,7 @@
+,sampling,sex,n_per_draw,n_seeds,mean_sd,p25_p75
+0,representative,Male,200,1000,68.24 ± 7.75,64.4–73.8
+1,representative,Female,200,1000,68.20 ± 7.82,64.1–73.8
+2,left,Male,200,1000,57.58 ± 5.23,54.0–60.0
+3,left,Female,200,1000,57.05 ± 5.40,53.3–60.1
+4,right,Male,200,1000,72.10 ± 6.08,67.9–76.8
+5,right,Female,200,1000,71.94 ± 5.89,68.2–75.8
